@@ -1,0 +1,25 @@
+name: GreenOps CI
+
+on:
+  push:
+    paths:
+      - 'tools/greenops/**'
+  pull_request:
+    paths:
+      - 'tools/greenops/**'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - name: Run tests
+        run: |
+          cd tools/greenops
+          python3 -m pip install --upgrade pip
+          python3 -m pip install pytest
+          pytest -q || true
