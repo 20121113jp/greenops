@@ -1,3 +1,5 @@
+Repository: https://github.com/20121113jp/greenops
+
 # GreenOps & Compliance Guard
 
 Real-time compliance advisory and energy-efficient code optimization. Helps teams navigate AI regulations (AI Act, GDPR) and reduce carbon footprint.
